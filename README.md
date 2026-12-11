@@ -93,7 +93,7 @@ Each panel is an original illustration of a documented project concept, not a sc
 
 ## Featured Engineering Projects — 2026
 
-[Explore six VICE//DEV portfolio mission briefs](https://vicedev-portfolio.vercel.app/#missions). The selected projects below include additional Go engineering work beyond those six missions. CI links identify a successful run at the checked revision on 11 December 2026; they do not certify production readiness.
+[Explore VICE//DEV portfolio mission briefs](https://vicedev-portfolio.vercel.app/#missions). The selected projects below include additional Go engineering work beyond the portfolio mission briefs. CI links identify a successful run at the checked revision on 11 December 2026; they do not certify production readiness.
 
 ### [AI Privacy Gateway ↗](https://github.com/0xyz-exe/ai-privacy-gateway)
 
@@ -101,7 +101,7 @@ Each panel is an original illustration of a documented project concept, not a sc
 
 Self-hostable, OpenAI-compatible AI proxy with PII redaction, privacy policy modes, request-scoped restoration, provider routing, and SSRF defenses. **Stack:** `PYTHON` `FASTAPI` `REACT` `DOCKER`. [Mission 01 brief ↗](https://vicedev-portfolio.vercel.app/missions/ai-privacy-gateway)
 
-**Evidence:** [CI passed](https://github.com/0xyz-exe/ai-privacy-gateway/actions/runs/41296087098) · commit `06b0e79`.
+**Evidence:** [CI passed](https://github.com/0xyz-exe/ai-privacy-gateway/actions/runs/48807819094) · commit `6d2a2b1` · 18 pytest tests · 74% line coverage · frontend build and dependency audits passed.
 
 ---
 
@@ -109,9 +109,9 @@ Self-hostable, OpenAI-compatible AI proxy with PII redaction, privacy policy mod
 
 ![Illustrative concurrent retail checkout with idempotency, PostgreSQL row locking, server-side totals, receipt and audit](./assets/project-big-market-pos.svg)
 
-Multi-branch retail POS with PostgreSQL row locking, checkout idempotency, HPP gross-profit reporting, and branch expense approvals. **Stack:** `LARAVEL` `PHP` `POSTGRESQL` `TAILWIND CSS` `PHPUNIT`. [Mission 03 brief ↗](https://vicedev-portfolio.vercel.app/missions/big-market-pos)
+Multi-branch retail POS with PostgreSQL row locking, checkout idempotency, HPP gross-profit reporting, and branch expense approvals. **Stack:** `LARAVEL 13` `PHP 8.3` `POSTGRESQL 17` `TAILWIND CSS` `PHPUNIT`. [Mission 03 brief ↗](https://vicedev-portfolio.vercel.app/missions/big-market-pos)
 
-**Evidence:** [Repository documentation and screenshots](https://github.com/0xyz-exe/big-market-pos#readme) · no successful main-head workflow run found in this review.
+**Evidence:** [CI passed](https://github.com/0xyz-exe/big-market-pos/actions/runs/48808001116) · commit `10864e1` · 72 PostgreSQL 17 tests / 315 assertions · SQLite line coverage 79.95% · Playwright smoke passed. [Documentation and screenshots](https://github.com/0xyz-exe/big-market-pos#readme).
 
 ---
 
@@ -119,9 +119,9 @@ Multi-branch retail POS with PostgreSQL row locking, checkout idempotency, HPP g
 
 ![Illustrative modular ERP flow from authentication to inventory, purchasing, sales, finance, and audit trail](./assets/project-erp-system-laravel.svg)
 
-Modular ERP covering inventory, purchasing, sales orders, finance ledger, HR, and audit logs with atomic database transactions. **Stack:** `LARAVEL` `BLADE` `TAILWIND CSS` `SQLITE` `PHPUNIT`. [Mission 02 brief ↗](https://vicedev-portfolio.vercel.app/missions/erp-system-laravel)
+Modular ERP covering inventory, purchasing, sales orders, finance ledger, HR, and audit logs with atomic database transactions. **Stack:** `LARAVEL 13` `PHP 8.4` `BLADE` `TAILWIND CSS` `SQLITE` `PHPUNIT`. [Mission 02 brief ↗](https://vicedev-portfolio.vercel.app/missions/erp-system-laravel)
 
-**Evidence:** [Repository documentation and screenshots](https://github.com/0xyz-exe/erp-system-laravel#readme) · no successful main-head workflow run found in this review.
+**Evidence:** [CI passed](https://github.com/0xyz-exe/erp-system-laravel/actions/runs/48807430398) · commit `003e9db` · 31 PHPUnit tests / 92 assertions · SQLite line coverage 83.65% · Playwright smoke passed. [Documentation and screenshots](https://github.com/0xyz-exe/erp-system-laravel#readme).
 
 ---
 
@@ -129,9 +129,9 @@ Modular ERP covering inventory, purchasing, sales orders, finance ledger, HR, an
 
 [![Illustrative PostgreSQL job queue with leased worker execution and durable retry flow](./assets/project-goqueue.svg)](https://github.com/0xyz-exe/goqueue)
 
-Self-hosted PostgreSQL-backed job queue with atomic claims, lease renewal, fenced completion, durable retries and expired-lease recovery. Active development; not production-ready. **Stack:** `GO` `POSTGRESQL` `PGX` `GOOSE`.
+Self-hosted PostgreSQL-backed job queue with atomic claims, lease renewal, fenced completion, durable retries and expired-lease recovery. Active development; not production-ready. **Stack:** `GO 1.27.5` `POSTGRESQL` `PGX` `GOOSE` `PLAYWRIGHT`.
 
-**Evidence:** [CI passed](https://github.com/0xyz-exe/goqueue/actions/runs/48466643248) · [Dashboard E2E and screenshots passed](https://github.com/0xyz-exe/goqueue/actions/runs/48466643417) · commit `a81ddc4`.
+**Evidence:** [CI passed](https://github.com/0xyz-exe/goqueue/actions/runs/48807762297) · [Dashboard E2E passed](https://github.com/0xyz-exe/goqueue/actions/runs/48807762377) · commit `a8373dd` · [CI screenshots](https://github.com/0xyz-exe/goqueue/tree/main/docs/screenshots).
 
 ---
 
@@ -139,9 +139,9 @@ Self-hosted PostgreSQL-backed job queue with atomic claims, lease renewal, fence
 
 ![MigrationPilot static PostgreSQL migration analysis illustration](./assets/project-migrationpilot.svg)
 
-PostgreSQL migration safety analyzer with AST-based DDL analysis, deterministic rules, risk explanations, zero-downtime SQL guidance, CLI checks, and SARIF output. **Stack:** `TYPESCRIPT` `POSTGRESQL` `NODE.JS`. [Mission 04 brief ↗](https://vicedev-portfolio.vercel.app/missions/migrationpilot)
+PostgreSQL migration safety analyzer with AST-based DDL analysis, deterministic rules, risk explanations, lower-risk SQL suggestions (not a guarantee of zero downtime), CLI checks, and SARIF output. **Stack:** `TYPESCRIPT` `POSTGRESQL` `NODE.JS`. [Mission 04 brief ↗](https://vicedev-portfolio.vercel.app/missions/migrationpilot)
 
-**Evidence:** [CI passed](https://github.com/0xyz-exe/migrationpilot/actions/runs/40680407534) · commit `79dd5e1`.
+**Evidence:** [CI passed](https://github.com/0xyz-exe/migrationpilot/actions/runs/48808133256) · commit `fde01d9` · Vitest, build and dependency audit passed.
 
 ---
 
@@ -162,7 +162,7 @@ Visual DAG business automation platform with topological execution, Fernet crede
 School content management system developed during the September 2025 Web Developer Internship, with admin CRUD, dynamic themes, and template import. **Stack:** `LARAVEL` `PHP` `BLADE` `TAILWIND CSS` `SQLITE`. [Mission 06 brief ↗](https://vicedev-portfolio.vercel.app/missions/school-cms)
 
 
-**Evidence:** [Repository documentation and screenshots](https://github.com/0xyz-exe/sekolah#readme) · no successful main-head workflow run found in this review.
+**Evidence:** [PR #4 CI passed](https://github.com/0xyz-exe/sekolah/actions/runs/48806432266) · [draft Laravel 13 PR #5 CI passed](https://github.com/0xyz-exe/sekolah/actions/runs/48807020891) · 25 PHPUnit tests / 61 assertions on reviewed PRs. Both PRs remain unmerged; main is Laravel 11 and has no verified exact-head CI run. [Documentation and screenshots](https://github.com/0xyz-exe/sekolah#readme).
 
 ---
 
