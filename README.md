@@ -93,7 +93,7 @@ Each panel is an original illustration of a documented project concept, not a sc
 
 ## Featured Engineering Projects — 2026
 
-[Explore VICE//DEV portfolio mission briefs](https://vicedev-portfolio.vercel.app/#missions). The selected projects below include additional Go engineering work beyond the portfolio mission briefs. CI links identify a successful run at the checked revision on 11 December 2026; they do not certify production readiness.
+[Explore seven VICE//DEV portfolio mission briefs](https://vicedev-portfolio.vercel.app/#missions). The selected projects below also include additional Go engineering work beyond those seven mission briefs. CI links identify a successful run at the checked revision on 11 December 2026; they do not certify production readiness.
 
 ### [AI Privacy Gateway ↗](https://github.com/0xyz-exe/ai-privacy-gateway)
 
@@ -129,7 +129,7 @@ Modular ERP covering inventory, purchasing, sales orders, finance ledger, HR, an
 
 [![Illustrative PostgreSQL job queue with leased worker execution and durable retry flow](./assets/project-goqueue.svg)](https://github.com/0xyz-exe/goqueue)
 
-Self-hosted PostgreSQL-backed job queue with atomic claims, lease renewal, fenced completion, durable retries and expired-lease recovery. Active development; not production-ready. **Stack:** `GO 1.27.5` `POSTGRESQL` `PGX` `GOOSE` `PLAYWRIGHT`.
+Self-hosted PostgreSQL-backed job queue with atomic claims, lease renewal, fenced completion, durable retries and expired-lease recovery. Active development; not production-ready. **Stack:** `GO 1.27.5` `POSTGRESQL` `PGX` `GOOSE` `PLAYWRIGHT`. [Mission 07 brief ↗](https://vicedev-portfolio.vercel.app/missions/goqueue)
 
 **Evidence:** [CI passed](https://github.com/0xyz-exe/goqueue/actions/runs/48807762297) · [Dashboard E2E passed](https://github.com/0xyz-exe/goqueue/actions/runs/48807762377) · commit `a8373dd` · [CI screenshots](https://github.com/0xyz-exe/goqueue/tree/main/docs/screenshots).
 
