@@ -13,9 +13,15 @@
 
 **Engineering Intelligent Digital Experiences.**
 
-I'm **Daniel Achmad Farizki, S.Kom.** — Software Engineer, Full-Stack Developer, AI Engineer and Prompt Engineer based in Sidoarjo, East Java, Indonesia · remote ready. Informatics graduate (UNUSIDA, 2026) building privacy-first AI gateways, modular Laravel ERP & retail POS platforms, static PostgreSQL tooling, and visual DAG engines. I also explore multi-agent orchestration and computer vision.
+I'm **Daniel Achmad Farizki, S.Kom.** — Software Engineer, Full-Stack Developer, AI Engineer and Prompt Engineer based in Sidoarjo, East Java, Indonesia · remote ready. Informatics graduate (UNUSIDA, 2026) building privacy-first AI gateways, modular Laravel ERP & retail POS platforms, static PostgreSQL tooling, Go backend infrastructure, and visual DAG engines. I also explore multi-agent orchestration and computer vision.
 
-[OPEN PORTFOLIO ↗](https://vicedev-portfolio.vercel.app/) &nbsp; / &nbsp; [Legacy portfolio ↗](https://0xyz-exe.github.io/)
+[Portfolio](https://vicedev-portfolio.vercel.app/) · [LinkedIn](https://id.linkedin.com/in/danielachmadfarizki) · [Email](mailto:danielachmadf@gmail.com) · [CV EN](https://vicedev-portfolio.vercel.app/assets/cv/Daniel-Achmad-Farizki-CV-EN.pdf) · [CV ID](https://vicedev-portfolio.vercel.app/assets/cv/Daniel-Achmad-Farizki-CV-ID.pdf)
+
+**Open to:** Software Engineering, Full-Stack, Backend and AI Application roles · Indonesia / international remote.
+
+**Selected work:** [AI Privacy Gateway](#ai-privacy-gateway-) · [Big Market POS](#big-market-pos-) · [ERP System](#erp-system-laravel-) · [GoQueue](#goqueue-) · [MigrationPilot](#migrationpilot-) · [School CMS](#school-cms--madina-mentari-teknologi-)
+
+**Quick navigation:** [Featured missions](#featured-engineering-projects--2026) · [Technical stack](#01--technical-stack) · [Experience](#experience--achievements) · [Experimental projects](#experimental--additional-projects) · [GitHub activity](#03--github-activity)
 
 <sub>VICE//DEV / EDITION 2026 · Interface systems · orchestration experiments · applied vision</sub>
 
@@ -36,22 +42,31 @@ I'm **Daniel Achmad Farizki, S.Kom.** — Software Engineer, Full-Stack Develope
 - Transactional ERP/POS systems, PostgreSQL safety tooling, and privacy-first AI gateways
 - Multi-agent workflows and LLM orchestration
 - Computer vision applications (OpenCV, YOLO)
-- Developer tooling and automation systems
+- Go backend services, durable workers, API design, developer tooling and automation systems
 
 ![Engineering focus areas: full-stack, AI/ML, backend, and mobile exploration](./assets/engineering-focus.svg)
-
-**Education & field experience:**
-- UNUSIDA · S.Kom. Informatics (2022–2026) · graduated 4 August 2026 · GPA 3.82/4.00
-- Web Developer Intern · Madina Mentari Teknologi (September 2025) · Laravel School CMS
-- Google Student Ambassador (October 2025–March 2026) · community and AI workshops
-- Co-author · [KOPEMAS Vol. 6 (2025), UMKM Branding Strategy ↗](https://new-conference.unisma.ac.id/index.php/KOPEMAS/article/view/1936)
 
 ---
 
 ## 01 / Technical Stack
 
+![Engineering loadout: languages, frontend, backend and AI, data, infrastructure and automation](./assets/technology-ecosystem.svg)
+
+| Domain | Technologies |
+|---|---|
+| Primary languages | PHP · Go · Python · TypeScript · JavaScript |
+| Frontend | React · Next.js · Blade · Tailwind CSS · Vite · HTML/CSS |
+| Backend | Laravel · Go net/http · FastAPI · Node.js |
+| Data & storage | PostgreSQL · SQLite · Redis · Qdrant · SQLAlchemy · Prisma · MinIO/S3 |
+| AI & intelligent systems | OpenCV · YOLO · LLM orchestration · RAG · OpenAI SDK · Ollama · Streamlit |
+| Testing, security & DevOps | PHPUnit · pytest · Vitest · Playwright · Go testing · Docker · Git/GitHub Actions · Gitleaks · govulncheck |
+| Additional & exploratory | C++ · Lua · NestJS · Three.js · ECharts · Socket.IO · Celery |
+
+<details>
+<summary>Technology icons and attribution</summary>
+
 <p align="center">
-  <a href="https://skillicons.dev" title="Technology icons"><img src="https://skillicons.dev/icons?i=php,python,js,ts,cpp,lua,html,css,react,nextjs,laravel,tailwind,postgres,redis,docker,git,github&theme=dark&perline=17&size=28" alt="Tech stack icons: PHP, Python, JavaScript, TypeScript, C++, Lua, HTML, CSS, React, Next.js, Laravel, Tailwind CSS, PostgreSQL, Redis, Docker, Git, and GitHub" /></a>
+  <a href="https://skillicons.dev" title="Technology icons"><img src="https://skillicons.dev/icons?i=php,go,python,js,ts,html,css,react,nextjs,laravel,tailwind,postgres,redis,docker,git,github,lua&theme=dark&perline=8&size=28" alt="Tech stack icons: PHP, Go, Python, JavaScript, TypeScript, Lua, HTML, CSS, React, Next.js, Laravel, Tailwind CSS, PostgreSQL, Redis, Docker, Git, and GitHub" /></a>
 </p>
 
 **Additional verified technology icons:** C++ · FastAPI · NestJS · Prisma · SQLite · Three.js · Vitest
@@ -66,17 +81,125 @@ I'm **Daniel Achmad Farizki, S.Kom.** — Software Engineer, Full-Stack Develope
   <img src="./assets/icons/Vitest-Dark.svg" width="44" height="44" alt="Vitest" />
 </p>
 
-**Also in the featured projects:** FastAPI · NestJS · SQLAlchemy · Prisma · Socket.IO · Qdrant · Celery · MinIO · OpenCV · YOLO · Streamlit · Blade
+**Icon sources:** [Skill Icons](https://github.com/tandpfun/skill-icons), MIT License. Local technology SVGs are unmodified source assets. Items without verified icon matches remain text-only.
 
-**Icon sources:** [Skill Icons](https://github.com/tandpfun/skill-icons), MIT License. SVG files are unmodified source assets. Items without verified icon matches remain text-only.
-
-**Languages:** PHP, Python, JavaScript, TypeScript, C++, Lua<br>**Web Frameworks:** Next.js, React, Laravel (Blade), NestJS, FastAPI, Tailwind CSS<br>**Data & Storage:** PostgreSQL, Redis, Qdrant (vector search), SQLAlchemy, Prisma<br>**AI/ML:** OpenCV, YOLO, LLM orchestration, RAG pipelines, Streamlit<br>**Infrastructure:** Docker, Git/GitHub, Celery, MinIO/S3<br>**Testing & Automation:** PHPUnit, pytest, Vitest, Playwright, GitHub Actions, CLI tooling<br>**AI Tooling:** OpenAI SDK, Ollama, prompt engineering, DAG workflows<br>**Additional Data & Storage:** SQLite
+</details>
 
 ---
 
 ## 02 / Project Index
 
-Each panel is an original illustration of a documented project concept, not a screenshot or a claim that an integration is production-ready.
+Each panel is an original illustration of a documented project concept, not a screenshot or a claim that an integration is production-ready. See the repository for implementation, limitations, and actual previews.
+
+## Featured Engineering Projects — 2026
+
+[Explore six VICE//DEV portfolio mission briefs](https://vicedev-portfolio.vercel.app/#missions). The selected projects below include additional Go engineering work beyond those six missions. CI links identify a successful run at the checked revision on 11 December 2026; they do not certify production readiness.
+
+### [AI Privacy Gateway ↗](https://github.com/0xyz-exe/ai-privacy-gateway)
+
+![AI Privacy Gateway request inspection and policy enforcement illustration](./assets/project-ai-privacy-gateway.svg)
+
+Self-hostable, OpenAI-compatible AI proxy with PII redaction, privacy policy modes, request-scoped restoration, provider routing, and SSRF defenses. **Stack:** `PYTHON` `FASTAPI` `REACT` `DOCKER`. [Mission 01 brief ↗](https://vicedev-portfolio.vercel.app/missions/ai-privacy-gateway)
+
+**Evidence:** [CI passed](https://github.com/0xyz-exe/ai-privacy-gateway/actions/runs/41296087098) · commit `06b0e79`.
+
+---
+
+### [Big Market POS ↗](https://github.com/0xyz-exe/big-market-pos)
+
+![Illustrative concurrent retail checkout with idempotency, PostgreSQL row locking, server-side totals, receipt and audit](./assets/project-big-market-pos.svg)
+
+Multi-branch retail POS with PostgreSQL row locking, checkout idempotency, HPP gross-profit reporting, and branch expense approvals. **Stack:** `LARAVEL` `PHP` `POSTGRESQL` `TAILWIND CSS` `PHPUNIT`. [Mission 03 brief ↗](https://vicedev-portfolio.vercel.app/missions/big-market-pos)
+
+**Evidence:** [Repository documentation and screenshots](https://github.com/0xyz-exe/big-market-pos#readme) · no successful main-head workflow run found in this review.
+
+---
+
+### [ERP System (Laravel) ↗](https://github.com/0xyz-exe/erp-system-laravel)
+
+![Illustrative modular ERP flow from authentication to inventory, purchasing, sales, finance, and audit trail](./assets/project-erp-system-laravel.svg)
+
+Modular ERP covering inventory, purchasing, sales orders, finance ledger, HR, and audit logs with atomic database transactions. **Stack:** `LARAVEL` `BLADE` `TAILWIND CSS` `SQLITE` `PHPUNIT`. [Mission 02 brief ↗](https://vicedev-portfolio.vercel.app/missions/erp-system-laravel)
+
+**Evidence:** [Repository documentation and screenshots](https://github.com/0xyz-exe/erp-system-laravel#readme) · no successful main-head workflow run found in this review.
+
+---
+
+### [GoQueue ↗](https://github.com/0xyz-exe/goqueue)
+
+[![Illustrative PostgreSQL job queue with leased worker execution and durable retry flow](./assets/project-goqueue.svg)](https://github.com/0xyz-exe/goqueue)
+
+Self-hosted PostgreSQL-backed job queue with atomic claims, lease renewal, fenced completion, durable retries and expired-lease recovery. Active development; not production-ready. **Stack:** `GO` `POSTGRESQL` `PGX` `GOOSE`.
+
+**Evidence:** [CI passed](https://github.com/0xyz-exe/goqueue/actions/runs/48466643248) · [Dashboard E2E and screenshots passed](https://github.com/0xyz-exe/goqueue/actions/runs/48466643417) · commit `a81ddc4`.
+
+---
+
+### [MigrationPilot ↗](https://github.com/0xyz-exe/migrationpilot)
+
+![MigrationPilot static PostgreSQL migration analysis illustration](./assets/project-migrationpilot.svg)
+
+PostgreSQL migration safety analyzer with AST-based DDL analysis, deterministic rules, risk explanations, zero-downtime SQL guidance, CLI checks, and SARIF output. **Stack:** `TYPESCRIPT` `POSTGRESQL` `NODE.JS`. [Mission 04 brief ↗](https://vicedev-portfolio.vercel.app/missions/migrationpilot)
+
+**Evidence:** [CI passed](https://github.com/0xyz-exe/migrationpilot/actions/runs/40680407534) · commit `79dd5e1`.
+
+---
+
+### [OpenBizFlow ↗](https://github.com/0xyz-exe/openbizflow)
+
+![Illustrative DAG workflow showing canvas, webhook trigger, topological execution, approval and audit](./assets/project-openbizflow.svg)
+
+Visual DAG business automation platform with topological execution, Fernet credential vault, HMAC-SHA256 webhooks, and human approval gates. **Stack:** `FASTAPI` `REACT FLOW` `REDIS` `POSTGRESQL`. [Mission 05 brief ↗](https://vicedev-portfolio.vercel.app/missions/openbizflow)
+
+**Evidence:** [OpenBizFlow CI passed](https://github.com/0xyz-exe/openbizflow/actions/runs/40642002820) · commit `b4a4353`.
+
+---
+
+### [School CMS — Madina Mentari Teknologi ↗](https://github.com/0xyz-exe/sekolah)
+
+![Illustrative school CMS workflow from admin access and template import to content, themes and public rendering](./assets/project-school-cms.svg)
+
+School content management system developed during the September 2025 Web Developer Internship, with admin CRUD, dynamic themes, and template import. **Stack:** `LARAVEL` `PHP` `BLADE` `TAILWIND CSS` `SQLITE`. [Mission 06 brief ↗](https://vicedev-portfolio.vercel.app/missions/school-cms)
+
+
+**Evidence:** [Repository documentation and screenshots](https://github.com/0xyz-exe/sekolah#readme) · no successful main-head workflow run found in this review.
+
+---
+
+### [GoWatch ↗](https://github.com/0xyz-exe/gowatch)
+
+[![Illustrative uptime monitor: HTTP and TCP checks, scheduler, and SQLite check history](./assets/project-gowatch.svg)](https://github.com/0xyz-exe/gowatch)
+
+Self-hosted HTTP(S) and TCP availability monitor with bounded workers, authenticated dashboard, and persisted check history. Development prototype. **Stack:** `GO` `SQLITE` `NET/HTTP` `PLAYWRIGHT`.
+
+**Evidence:** [CI passed](https://github.com/0xyz-exe/gowatch/actions/runs/47601429720) · commit `51286d9`.
+
+---
+
+### [GoNotify ↗](https://github.com/0xyz-exe/gonotify)
+
+[![Illustrative durable notification flow with queue, worker pool, delivery history, and replay](./assets/project-gonotify.svg)](https://github.com/0xyz-exe/gonotify)
+
+Notification service prototype with persistent SQLite queue, bounded workers, retries, audit history, dead-letter replay, in-app inbox and SSE updates. SMTP interoperability is not established. **Stack:** `GO` `SQLITE` `NET/HTTP` `SSE`.
+
+**Evidence:** [Go checks passed](https://github.com/0xyz-exe/gonotify/actions/runs/47976242402) · commit `37ef565`.
+
+---
+
+### [SiteHadir ↗](https://github.com/0xyz-exe/sitehadir)
+
+[![Illustrative attendance flow with check-in and check-out, unique attendance constraint, and history filters](./assets/project-sitehadir.svg)](https://github.com/0xyz-exe/sitehadir)
+
+Responsive employee attendance assessment demo with server-side Jakarta timestamps, duplicate prevention, check-in/out, and date/location filters. Uses fictional data; not a production identity or access-control system. **Stack:** `LARAVEL` `PHP` `SQLITE` `PHPUNIT` `PLAYWRIGHT`.
+
+**Evidence:** [CI passed](https://github.com/0xyz-exe/sitehadir/actions/runs/47782474245) · commit `dcd4f37`.
+
+---
+
+## Experimental & Additional Projects
+
+<details>
+<summary>Explore five additional projects — prototypes, reference implementations and developer tools</summary>
 
 <p><code>PROJECT / 001</code> &nbsp; <code>AGENT WORKFLOW · PROTOTYPE</code></p>
 
@@ -112,23 +235,8 @@ A multi-tenant AI/RAG platform starter built around Next.js, FastAPI, PostgreSQL
 
 **Stack:** `NEXT.JS` `FASTAPI` `QDRANT` `REDIS/CELERY` `MINIO`
 
+
 ---
-
-## Featured Engineering Projects — 2026
-
-[Explore all six VICE//DEV mission briefs ↗](https://vicedev-portfolio.vercel.app/#missions). The original project index and additional engineering projects are retained below. Project panels are illustrative, not product screenshots or live execution traces.
-
-### [MigrationPilot ↗](https://github.com/0xyz-exe/migrationpilot)
-
-![MigrationPilot static PostgreSQL migration analysis illustration](./assets/project-migrationpilot.svg)
-
-PostgreSQL migration safety analyzer with AST-based DDL analysis, deterministic rules, risk explanations, zero-downtime SQL guidance, CLI checks, and SARIF output. **Stack:** `TYPESCRIPT` `POSTGRESQL` `NODE.JS`. [Mission 04 brief ↗](https://vicedev-portfolio.vercel.app/missions/migrationpilot)
-
-### [AI Privacy Gateway ↗](https://github.com/0xyz-exe/ai-privacy-gateway)
-
-![AI Privacy Gateway request inspection and policy enforcement illustration](./assets/project-ai-privacy-gateway.svg)
-
-Self-hostable, OpenAI-compatible AI proxy with PII redaction, privacy policy modes, request-scoped restoration, provider routing, and SSRF defenses. **Stack:** `PYTHON` `FASTAPI` `REACT` `DOCKER`. [Mission 01 brief ↗](https://vicedev-portfolio.vercel.app/missions/ai-privacy-gateway)
 
 ### [OSS Dependency Intelligence ↗](https://github.com/0xyz-exe/oss-dependency-intelligence)
 
@@ -136,36 +244,25 @@ Self-hostable, OpenAI-compatible AI proxy with PII redaction, privacy policy mod
 
 Local-first software composition analysis for multi-ecosystem dependency discovery, OSV vulnerability checks, SPDX license policies, and CycloneDX/SPDX SBOM exports. **Stack:** `PYTHON` `FASTAPI` `REACT` `SQLITE`.
 
+---
+
 ### [DataSphere ↗](https://github.com/0xyz-exe/datasphere)
 
 ![DataSphere browser-local data analytics workspace illustration](./assets/project-datasphere.svg)
 
 Browser-local CSV/JSON analytics workspace with profiling, transformations, interactive 2D/3D visualizations, and IndexedDB persistence. **Stack:** `REACT` `TYPESCRIPT` `ECHARTS` `THREE.JS`.
 
+</details>
 
-### [ERP System (Laravel) ↗](https://github.com/0xyz-exe/erp-system-laravel)
+---
 
-![Illustrative modular ERP flow from authentication to inventory, purchasing, sales, finance, and audit trail](./assets/project-erp-system-laravel.svg)
+## Experience & Achievements
 
-Modular ERP covering inventory, purchasing, sales orders, finance ledger, HR, and audit logs with atomic database transactions. **Stack:** `LARAVEL` `BLADE` `TAILWIND CSS` `SQLITE` `PHPUNIT`. [Mission 02 brief ↗](https://vicedev-portfolio.vercel.app/missions/erp-system-laravel)
-
-### [Big Market POS ↗](https://github.com/0xyz-exe/big-market-pos)
-
-![Illustrative concurrent retail checkout with idempotency, PostgreSQL row locking, server-side totals, receipt and audit](./assets/project-big-market-pos.svg)
-
-Multi-branch retail POS with PostgreSQL row locking, checkout idempotency, HPP gross-profit reporting, and branch expense approvals. **Stack:** `LARAVEL` `PHP` `POSTGRESQL` `TAILWIND CSS` `PHPUNIT`. [Mission 03 brief ↗](https://vicedev-portfolio.vercel.app/missions/big-market-pos)
-
-### [OpenBizFlow ↗](https://github.com/0xyz-exe/openbizflow)
-
-![Illustrative DAG workflow showing canvas, webhook trigger, topological execution, approval and audit](./assets/project-openbizflow.svg)
-
-Visual DAG business automation platform with topological execution, Fernet credential vault, HMAC-SHA256 webhooks, and human approval gates. **Stack:** `FASTAPI` `REACT FLOW` `REDIS` `POSTGRESQL`. [Mission 05 brief ↗](https://vicedev-portfolio.vercel.app/missions/openbizflow)
-
-### [School CMS — Madina Mentari Teknologi ↗](https://github.com/0xyz-exe/sekolah)
-
-![Illustrative school CMS workflow from admin access and template import to content, themes and public rendering](./assets/project-school-cms.svg)
-
-School content management system developed during the September 2025 Web Developer Internship, with admin CRUD, dynamic themes, and template import. **Stack:** `LARAVEL` `PHP` `BLADE` `TAILWIND CSS` `SQLITE`. [Mission 06 brief ↗](https://vicedev-portfolio.vercel.app/missions/school-cms)
+**Education & field experience:**
+- UNUSIDA · S.Kom. Informatics (2022–2026) · graduated 4 August 2026 · GPA 3.82/4.00
+- Web Developer Intern · Madina Mentari Teknologi (September 2025) · Laravel School CMS
+- Google Student Ambassador (October 2025–March 2026) · community and AI workshops
+- Co-author · [KOPEMAS Vol. 6 (2025), UMKM Branding Strategy ↗](https://new-conference.unisma.ac.id/index.php/KOPEMAS/article/view/1936)
 
 ---
 
@@ -197,6 +294,6 @@ Widgets provided by [github-readme-stats](https://github.com/anuraghazra/github-
 
 [GitHub Profile ↗](https://github.com/0xyz-exe) &nbsp; / &nbsp; [Portfolio ↗](https://vicedev-portfolio.vercel.app/) &nbsp; / &nbsp; [Legacy portfolio ↗](https://0xyz-exe.github.io/)
 
-[LinkedIn ↗](https://id.linkedin.com/in/danielachmadfarizki) &nbsp; / &nbsp; [CV · EN (PDF)](https://vicedev-portfolio.vercel.app/assets/cv/Daniel-Achmad-Farizki-CV-EN.pdf) &nbsp; / &nbsp; [CV · ID (PDF)](https://vicedev-portfolio.vercel.app/assets/cv/Daniel-Achmad-Farizki-CV-ID.pdf)
+[LinkedIn ↗](https://id.linkedin.com/in/danielachmadfarizki) &nbsp; / &nbsp; [Email](mailto:danielachmadf@gmail.com) &nbsp; / &nbsp; [CV · EN (PDF)](https://vicedev-portfolio.vercel.app/assets/cv/Daniel-Achmad-Farizki-CV-EN.pdf) &nbsp; / &nbsp; [CV · ID (PDF)](https://vicedev-portfolio.vercel.app/assets/cv/Daniel-Achmad-Farizki-CV-ID.pdf)
 
 <sub>PUBLIC CHANNELS ONLY · SIDOARJO, EAST JAVA, INDONESIA · REMOTE READY</sub>
