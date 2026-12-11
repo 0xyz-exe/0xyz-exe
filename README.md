@@ -1,7 +1,7 @@
-![0xyz-exe — an original dark field-register header with an orbital wireframe, chartreuse coordinate grid, and the software / intelligence / computer-vision descriptor](./assets/profile-header.svg)
+![VICE//DEV — Daniel Achmad Farizki, Software Engineer, Full-Stack Developer, AI Engineer and Prompt Engineer; Sidoarjo, Indonesia, remote ready; original night-sunset skyline](./assets/profile-header.svg)
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=0xyz-exe&label=Profile%20views&color=0e75b6&style=flat" alt="0xyz-exe" />
+  <img src="https://komarev.com/ghpvc/?username=0xyz-exe&label=Profile%20views&color=F25B9B&style=flat" alt="0xyz-exe" />
   <img src="https://img.shields.io/github/followers/0xyz-exe?label=Followers&style=social" alt="followers" />
   <img src="https://img.shields.io/github/stars/0xyz-exe?affiliations=OWNER%2CCOLLABORATOR&style=social" alt="stars" />
 </p>
@@ -11,19 +11,19 @@
 [![Daily Maintenance](https://github.com/0xyz-exe/0xyz-exe/actions/workflows/daily-maintenance.yml/badge.svg)](https://github.com/0xyz-exe/0xyz-exe/actions/workflows/daily-maintenance.yml)
 
 
-**Building systems at the edge of software and intelligence.**
+**Engineering Intelligent Digital Experiences.**
 
-I design and engineer web applications, AI-driven tools, multi-agent orchestration systems, and computer-vision pipelines. Full-stack developer and ML engineer based in Surabaya, Indonesia.
+I'm **Daniel Achmad Farizki, S.Kom.** — Software Engineer, Full-Stack Developer, AI Engineer and Prompt Engineer based in Sidoarjo, East Java, Indonesia · remote ready. Informatics graduate (UNUSIDA, 2026) building privacy-first AI gateways, modular Laravel ERP & retail POS platforms, static PostgreSQL tooling, and visual DAG engines. I also explore multi-agent orchestration and computer vision.
 
-[OPEN PORTFOLIO ↗](https://0xyz-exe.github.io/)
+[OPEN PORTFOLIO ↗](https://vicedev-portfolio.vercel.app/) &nbsp; / &nbsp; [Legacy portfolio ↗](https://0xyz-exe.github.io/)
 
-<sub>FIELD NOTE / Interface systems · orchestration experiments · applied vision</sub>
+<sub>VICE//DEV / EDITION 2026 · Interface systems · orchestration experiments · applied vision</sub>
 
 ---
 
 ## 00 / Engineering Philosophy
 
-I build software where clarity, maintainability, and practical problem-solving matter more than unnecessary complexity. 
+**Structure first. Evidence over assumption.** I work from the system boundary inward: define data contracts, access boundaries, and failure modes before adding interface polish. I build software where clarity, maintainability, and practical problem-solving matter more than unnecessary complexity. AI coding agents accelerate iteration while architecture, security verification, and maintainability remain my responsibility.
 
 **Core principles:**
 - Ship working solutions, iterate from real constraints
@@ -32,12 +32,19 @@ I build software where clarity, maintainability, and practical problem-solving m
 - Document limitations honestly; prefer transparency over marketing
 
 **Current focus:**
-- Full-stack web engineering (Next.js, TypeScript, FastAPI, Python)
+- Full-stack web engineering (Laravel, Next.js, React, TypeScript, FastAPI, Python)
+- Transactional ERP/POS systems, PostgreSQL safety tooling, and privacy-first AI gateways
 - Multi-agent workflows and LLM orchestration
 - Computer vision applications (OpenCV, YOLO)
 - Developer tooling and automation systems
 
 ![Engineering focus areas: full-stack, AI/ML, backend, and mobile exploration](./assets/engineering-focus.svg)
+
+**Education & field experience:**
+- UNUSIDA · S.Kom. Informatics (2022–2026) · graduated 4 August 2026 · GPA 3.82/4.00
+- Web Developer Intern · Madina Mentari Teknologi (September 2025) · Laravel School CMS
+- Google Student Ambassador (October 2025–March 2026) · community and AI workshops
+- Co-author · [KOPEMAS Vol. 6 (2025), UMKM Branding Strategy ↗](https://new-conference.unisma.ac.id/index.php/KOPEMAS/article/view/1936)
 
 ---
 
@@ -63,7 +70,7 @@ I build software where clarity, maintainability, and practical problem-solving m
 
 **Icon sources:** [Skill Icons](https://github.com/tandpfun/skill-icons), MIT License. SVG files are unmodified source assets. Items without verified icon matches remain text-only.
 
-**Languages:** PHP, Python, JavaScript, TypeScript, C++, Lua<br>**Web Frameworks:** Next.js, React, Laravel (Blade), NestJS, FastAPI, Tailwind CSS<br>**Data & Storage:** PostgreSQL, Redis, Qdrant (vector search), SQLAlchemy, Prisma<br>**AI/ML:** OpenCV, YOLO, LLM orchestration, RAG pipelines, Streamlit<br>**Infrastructure:** Docker, Git/GitHub, Celery, MinIO/S3
+**Languages:** PHP, Python, JavaScript, TypeScript, C++, Lua<br>**Web Frameworks:** Next.js, React, Laravel (Blade), NestJS, FastAPI, Tailwind CSS<br>**Data & Storage:** PostgreSQL, Redis, Qdrant (vector search), SQLAlchemy, Prisma<br>**AI/ML:** OpenCV, YOLO, LLM orchestration, RAG pipelines, Streamlit<br>**Infrastructure:** Docker, Git/GitHub, Celery, MinIO/S3<br>**Testing & Automation:** PHPUnit, pytest, Vitest, Playwright, GitHub Actions, CLI tooling<br>**AI Tooling:** OpenAI SDK, Ollama, prompt engineering, DAG workflows<br>**Additional Data & Storage:** SQLite
 
 ---
 
@@ -109,17 +116,19 @@ A multi-tenant AI/RAG platform starter built around Next.js, FastAPI, PostgreSQL
 
 ## Featured Engineering Projects — 2026
 
+[Explore all six VICE//DEV mission briefs ↗](https://vicedev-portfolio.vercel.app/#missions). The original project index and additional engineering projects are retained below. Project panels are illustrative, not product screenshots or live execution traces.
+
 ### [MigrationPilot ↗](https://github.com/0xyz-exe/migrationpilot)
 
 ![MigrationPilot static PostgreSQL migration analysis illustration](./assets/project-migrationpilot.svg)
 
-PostgreSQL migration safety analyzer with AST-based DDL analysis, deterministic rules, risk explanations, zero-downtime SQL guidance, CLI checks, and SARIF output. **Stack:** `TYPESCRIPT` `POSTGRESQL` `NODE.JS`.
+PostgreSQL migration safety analyzer with AST-based DDL analysis, deterministic rules, risk explanations, zero-downtime SQL guidance, CLI checks, and SARIF output. **Stack:** `TYPESCRIPT` `POSTGRESQL` `NODE.JS`. [Mission 04 brief ↗](https://vicedev-portfolio.vercel.app/missions/migrationpilot)
 
 ### [AI Privacy Gateway ↗](https://github.com/0xyz-exe/ai-privacy-gateway)
 
 ![AI Privacy Gateway request inspection and policy enforcement illustration](./assets/project-ai-privacy-gateway.svg)
 
-Self-hostable, OpenAI-compatible AI proxy with PII redaction, privacy policy modes, request-scoped restoration, provider routing, and SSRF defenses. **Stack:** `PYTHON` `FASTAPI` `REACT` `DOCKER`.
+Self-hostable, OpenAI-compatible AI proxy with PII redaction, privacy policy modes, request-scoped restoration, provider routing, and SSRF defenses. **Stack:** `PYTHON` `FASTAPI` `REACT` `DOCKER`. [Mission 01 brief ↗](https://vicedev-portfolio.vercel.app/missions/ai-privacy-gateway)
 
 ### [OSS Dependency Intelligence ↗](https://github.com/0xyz-exe/oss-dependency-intelligence)
 
@@ -133,18 +142,43 @@ Local-first software composition analysis for multi-ecosystem dependency discove
 
 Browser-local CSV/JSON analytics workspace with profiling, transformations, interactive 2D/3D visualizations, and IndexedDB persistence. **Stack:** `REACT` `TYPESCRIPT` `ECHARTS` `THREE.JS`.
 
----
 
+### [ERP System (Laravel) ↗](https://github.com/0xyz-exe/erp-system-laravel)
+
+![Illustrative modular ERP flow from authentication to inventory, purchasing, sales, finance, and audit trail](./assets/project-erp-system-laravel.svg)
+
+Modular ERP covering inventory, purchasing, sales orders, finance ledger, HR, and audit logs with atomic database transactions. **Stack:** `LARAVEL` `BLADE` `TAILWIND CSS` `SQLITE` `PHPUNIT`. [Mission 02 brief ↗](https://vicedev-portfolio.vercel.app/missions/erp-system-laravel)
+
+### [Big Market POS ↗](https://github.com/0xyz-exe/big-market-pos)
+
+![Illustrative concurrent retail checkout with idempotency, PostgreSQL row locking, server-side totals, receipt and audit](./assets/project-big-market-pos.svg)
+
+Multi-branch retail POS with PostgreSQL row locking, checkout idempotency, HPP gross-profit reporting, and branch expense approvals. **Stack:** `LARAVEL` `PHP` `POSTGRESQL` `TAILWIND CSS` `PHPUNIT`. [Mission 03 brief ↗](https://vicedev-portfolio.vercel.app/missions/big-market-pos)
+
+### [OpenBizFlow ↗](https://github.com/0xyz-exe/openbizflow)
+
+![Illustrative DAG workflow showing canvas, webhook trigger, topological execution, approval and audit](./assets/project-openbizflow.svg)
+
+Visual DAG business automation platform with topological execution, Fernet credential vault, HMAC-SHA256 webhooks, and human approval gates. **Stack:** `FASTAPI` `REACT FLOW` `REDIS` `POSTGRESQL`. [Mission 05 brief ↗](https://vicedev-portfolio.vercel.app/missions/openbizflow)
+
+### [School CMS — Madina Mentari Teknologi ↗](https://github.com/0xyz-exe/sekolah)
+
+![Illustrative school CMS workflow from admin access and template import to content, themes and public rendering](./assets/project-school-cms.svg)
+
+School content management system developed during the September 2025 Web Developer Internship, with admin CRUD, dynamic themes, and template import. **Stack:** `LARAVEL` `PHP` `BLADE` `TAILWIND CSS` `SQLITE`. [Mission 06 brief ↗](https://vicedev-portfolio.vercel.app/missions/school-cms)
+
+---
 
 ## 03 / GitHub Activity
 
 <p align="center">
-  <a href="https://github.com/0xyz-exe?tab=overview"><img src="https://github-readme-stats.vercel.app/api?username=0xyz-exe&show_icons=true&hide_rank=true&count_private=false&bg_color=1B1F2A&title_color=7AA2F7&text_color=53D8D1&icon_color=BB9AF7&border_color=3A4052" width="49%" alt="Live public GitHub statistics for 0xyz-exe; rank hidden" /></a>
-<p align="center">
-  <a href="https://github.com/0xyz-exe?tab=overview"><img src="https://streak-stats.demolab.com?user=0xyz-exe&theme=dark&background=1B1F2A&border=3A4052&stroke=3A4052&ring=7AA2F7&fire=BB9AF7&currStreakNum=53D8D1&sideNums=53D8D1&currStreakLabel=7AA2F7&sideLabels=7AA2F7&dates=53D8D1" width="49%" alt="Live GitHub contribution total, current streak, and longest streak for 0xyz-exe" /></a>
+  <a href="https://github.com/0xyz-exe?tab=overview"><img src="https://github-readme-stats.vercel.app/api?username=0xyz-exe&show_icons=true&hide_rank=true&count_private=false&bg_color=151525&title_color=FC8E79&text_color=53BCD7&icon_color=F25B9B&border_color=3A3A5C" width="49%" alt="Live public GitHub statistics for 0xyz-exe; rank hidden" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/0xyz-exe?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xyz-exe&layout=compact&langs_count=6&custom_title=Most%20Used%20Languages&count_private=false&bg_color=1B1F2A&title_color=7AA2F7&text_color=53D8D1&border_color=3A4052" width="300" alt="Most used languages by code volume in 0xyz-exe's public repositories; not a proficiency ranking" /></a>
+  <a href="https://github.com/0xyz-exe?tab=overview"><img src="https://streak-stats.demolab.com?user=0xyz-exe&theme=dark&background=151525&border=3A3A5C&stroke=3A3A5C&ring=FC8E79&fire=F25B9B&currStreakNum=53BCD7&sideNums=53BCD7&currStreakLabel=FC8E79&sideLabels=FC8E79&dates=53BCD7" width="49%" alt="Live GitHub contribution total, current streak, and longest streak for 0xyz-exe" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/0xyz-exe?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xyz-exe&layout=compact&langs_count=6&custom_title=Most%20Used%20Languages&count_private=false&bg_color=151525&title_color=FC8E79&text_color=53BCD7&border_color=3A3A5C" width="300" alt="Most used languages by code volume in 0xyz-exe's public repositories; not a proficiency ranking" /></a>
 </p>
 
 **Data sources:**
@@ -159,8 +193,10 @@ Widgets provided by [github-readme-stats](https://github.com/anuraghazra/github-
 
 ## 04 / Outbound
 
-![Closing panel: 0xyz-exe field notes, with two verified outbound destinations](./assets/contact-outro.svg)
+![Closing panel: VICE//DEV sunset skyline and an invitation to start a new mission](./assets/contact-outro.svg)
 
-[GitHub Profile ↗](https://github.com/0xyz-exe) &nbsp; / &nbsp; [Portfolio ↗](https://0xyz-exe.github.io/)
+[GitHub Profile ↗](https://github.com/0xyz-exe) &nbsp; / &nbsp; [Portfolio ↗](https://vicedev-portfolio.vercel.app/) &nbsp; / &nbsp; [Legacy portfolio ↗](https://0xyz-exe.github.io/)
 
-<sub>PUBLIC CHANNELS ONLY · SURABAYA, INDONESIA</sub>
+[LinkedIn ↗](https://id.linkedin.com/in/danielachmadfarizki) &nbsp; / &nbsp; [CV · EN (PDF)](https://vicedev-portfolio.vercel.app/assets/cv/Daniel-Achmad-Farizki-CV-EN.pdf) &nbsp; / &nbsp; [CV · ID (PDF)](https://vicedev-portfolio.vercel.app/assets/cv/Daniel-Achmad-Farizki-CV-ID.pdf)
+
+<sub>PUBLIC CHANNELS ONLY · SIDOARJO, EAST JAVA, INDONESIA · REMOTE READY</sub>
